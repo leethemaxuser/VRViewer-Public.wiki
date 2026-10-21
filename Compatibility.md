@@ -4,6 +4,32 @@ VRViewer compatibility depends on the application's available capture sources, t
 
 This page describes how to evaluate compatibility and report configurations that work or fail.
 
+## System Requirements
+
+| Component | Requirement |
+|---|---|
+| Operating System | Windows 10 or Windows 11 (64-bit) |
+| Processor | 2-core CPU or better |
+| Memory | 4 GB RAM |
+| Graphics | GPU supporting the graphics APIs required by the selected source |
+| Supported Sources | SteamVR and OpenXR runtimes |
+| OpenXR Graphics APIs | Direct3D 11 (D3D11), Direct3D 12 (D3D12) |
+| Storage | 5 GB of free disk space |
+| Internet | Required for online license validation, updates, and downloads, where applicable |
+
+### VR Headset Compatibility
+
+VRViewer supports stereoscopic headsets using a conventional two-view layout (left and right eye). Quad-view rendering configurations are not supported.
+
+### Anti-Cheat Compatibility
+
+- **Easy Anti-Cheat (EAC):** Currently supported.
+- **BattlEye:** Not supported when using the OpenXR capture source.
+
+Anti-cheat compatibility may vary by game, capture source, and anti-cheat configuration. Support for one anti-cheat system does not guarantee compatibility with every game using it.
+
+*These are baseline recommendations, not guaranteed minimums. Windows 10 was tested in a virtual machine with 2 vCPUs and 2 GB RAM for installation and the UI/Test source only. OpenXR and SteamVR capture requirements have not yet been validated under these resource constraints. Hardware and runtime compatibility may vary.*
+
 ## Headsets
 
 A headset working with its normal VR software does not, by itself, guarantee compatibility with every VRViewer source.
