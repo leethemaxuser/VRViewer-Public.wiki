@@ -2,21 +2,21 @@
 
 This page covers common issues when installing, launching, and using VRViewer.
 
-If your issue isn't covered here, [[open a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose)](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose).
+If your issue isn't covered here, [open a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose).
 
 Before reporting a problem, make sure you're using the latest version of VRViewer and review the relevant steps below.
 
 ## Table of Contents
 
-- [[VRViewer won't launch](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-wont-launch)](#vrviewer-wont-launch)
-- [[The viewer displays a black screen](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-viewer-displays-a-black-screen)](#the-viewer-displays-a-black-screen)
-- [[OpenXR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#openxr-source-isnt-working)](#openxr-source-isnt-working)
-- [[SteamVR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#steamvr-source-isnt-working)](#steamvr-source-isnt-working)
-- [[The image is incorrect or distorted](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-image-is-incorrect-or-distorted)](#the-image-is-incorrect-or-distorted)
-- [[VRViewer crashes or freezes](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-crashes-or-freezes)](#vrviewer-crashes-or-freezes)
-- [[Performance or latency problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#performance-or-latency-problems)](#performance-or-latency-problems)
-- [[Installation or update problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#installation-or-update-problems)](#installation-or-update-problems)
-- [[Collecting information for a bug report](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#collecting-information-for-a-bug-report)](#collecting-information-for-a-bug-report)
+- [VRViewer won't launch](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-wont-launch)
+- [The viewer displays a black screen](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-viewer-displays-a-black-screen)
+- [OpenXR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#openxr-source-isnt-working)
+- [SteamVR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#steamvr-source-isnt-working)
+- [The image is incorrect or distorted](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-image-is-incorrect-or-distorted)
+- [VRViewer crashes or freezes](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-crashes-or-freezes)
+- [Performance or latency problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#performance-or-latency-problems)
+- [Installation or update problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#installation-or-update-problems)
+- [Collecting information for a bug report](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#collecting-information-for-a-bug-report)
 
 ---
 
@@ -30,7 +30,7 @@ If VRViewer fails to open or closes immediately:
 4. If the problem began after an update, note the previous and current versions.
 5. Restart Windows if the application or a related VR runtime appears stuck.
 
-If the application still won't launch, [[open a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose)](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose) and include the error message, VRViewer version, and relevant logs.
+If the application still won't launch, [open a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose) and include the error message, VRViewer version, and relevant logs.
 
 ## The viewer displays a black screen
 
@@ -120,7 +120,7 @@ If the installer fails repeatedly, include the Windows version and the exact err
 
 ## Collecting information for a bug report
 
-If none of the steps above resolves your issue, [[submit a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose)](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose).
+If none of the steps above resolves your issue, [submit a bug report](https://github.com/leethemaxuser/VRViewer-Public/issues/new/choose).
 
 Please include as much of the following information as you can:
 
