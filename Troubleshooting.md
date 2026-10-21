@@ -8,15 +8,15 @@ Before reporting a problem, make sure you're using the latest version of VRViewe
 
 ## Table of Contents
 
-- [VRViewer won't launch](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-wont-launch)
-- [The viewer displays a black screen](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-viewer-displays-a-black-screen)
-- [OpenXR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#openxr-source-isnt-working)
-- [SteamVR source isn't working](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#steamvr-source-isnt-working)
-- [The image is incorrect or distorted](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#the-image-is-incorrect-or-distorted)
-- [VRViewer crashes or freezes](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#vrviewer-crashes-or-freezes)
-- [Performance or latency problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#performance-or-latency-problems)
-- [Installation or update problems](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#installation-or-update-problems)
-- [Collecting information for a bug report](https://chatgpt.com/c/6ad111ef-944c-83ea-92ad-122a86ff075e#collecting-information-for-a-bug-report)
+- [VRViewer won't launch](#vrviewer-wont-launch)
+- [The viewer displays a black screen](#the-viewer-displays-a-black-screen)
+- [OpenXR source isn't working](#openxr-source-isnt-working)
+- [SteamVR source isn't working](#steamvr-source-isnt-working)
+- [The image is incorrect or distorted](#the-image-is-incorrect-or-distorted)
+- [VRViewer crashes or freezes](#vrviewer-crashes-or-freezes)
+- [Performance or latency problems](#performance-or-latency-problems)
+- [Installation or update problems](#installation-or-update-problems)
+- [Collecting information for a bug report](#collecting-information-for-a-bug-report)
 
 ---
 
